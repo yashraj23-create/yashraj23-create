@@ -120,16 +120,6 @@ Practising data structures and algorithms while strengthening problem-solving fu
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashraj23-create&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D98A&text_color=C9D1D9" alt="Most-used programming languages" />
 </p>
 
-### `git --activity`
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yashraj23-create&bg_color=0D1117&color=39D98A&line=168B52&point=39D98A&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/yashraj23-create/yashraj23-create/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%" />
-</p>
-
 ---
 
 <p align="center">
