@@ -8,10 +8,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile-terminal.svg" alt="Yashraj's engineering profile terminal" width="760" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/FOCUS-Backend%20Engineering-168B52?style=flat-square&labelColor=161B22" alt="Backend Engineering" />
   <img src="https://img.shields.io/badge/INTEREST-Distributed%20Systems-168B52?style=flat-square&labelColor=161B22" alt="Distributed Systems" />
   <img src="https://img.shields.io/badge/PRIMARY-Java-168B52?style=flat-square&labelColor=161B22&logo=openjdk&logoColor=white" alt="Java" />
